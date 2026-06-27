@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Traditional Batik-inspired motif -->
+    <path
+        android:pathData="M12,2 L14.5,7 L19.5,7.5 L15.5,11 L16.8,16 L12,13.5 L7.2,16 L8.5,11 L4.5,7.5 L9.5,7 Z"
+        android:fillColor="#1A8C2C16" />
+    <path
+        android:pathData="M12,4 L13.5,8 L17.5,8.3 L14.3,11 L15.2,15 L12,13 L8.8,15 L9.7,11 L6.5,8.3 L10.5,8 Z"
+        android:fillColor="#0D2E5A44" />
+    <path
+        android:pathData="M 12,9 A 2,2 0 1 1 12,13 A 2,2 0 1 1 12,9 Z"
+        android:fillColor="#26D4AF37" />
+</vector>
